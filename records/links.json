@@ -1,0 +1,27 @@
+[
+  {
+    "id": "lost",
+    "cell": "cell-a",
+    "serial": "o1",
+    "signature_exists": true,
+    "receipt_exists": false
+  },
+  {
+    "id": "waiting",
+    "cell": "cell-a",
+    "serial": "o2",
+    "signature_exists": false,
+    "receipt_exists": false
+  },
+  {
+    "id": "event",
+    "disconnect": "cell-a",
+    "after": "signature before return"
+  },
+  {
+    "id": "split",
+    "cell": "cell-b",
+    "serial": "m1",
+    "separate_allowance": true
+  }
+]

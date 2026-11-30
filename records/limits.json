@@ -1,0 +1,35 @@
+[
+  {
+    "id": "policy",
+    "signature": "Ed25519",
+    "authority": [
+      "process",
+      "quality"
+    ],
+    "max_x": 2,
+    "max_y": 1
+  },
+  {
+    "id": "slot-1",
+    "cell": "cell-a",
+    "generation": 1,
+    "orders": [
+      "order-x"
+    ]
+  },
+  {
+    "id": "slot-2",
+    "cell": "cell-b",
+    "generation": 2,
+    "orders": [
+      "order-x",
+      "order-y"
+    ]
+  },
+  {
+    "id": "pause",
+    "order": "order-x",
+    "at": 20,
+    "authority": "quality"
+  }
+]

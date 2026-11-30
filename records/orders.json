@@ -1,0 +1,31 @@
+[
+  {
+    "id": "order-x",
+    "line": "line-x",
+    "revision": 3,
+    "model": "optical",
+    "serials": [
+      "o1",
+      "o2",
+      "o3"
+    ],
+    "body": "synthetic product manifest"
+  },
+  {
+    "id": "order-y",
+    "line": "line-y",
+    "revision": 1,
+    "model": "memory",
+    "serials": [
+      "m1"
+    ],
+    "body": "synthetic memory manifest"
+  },
+  {
+    "id": "revision",
+    "order": "order-x",
+    "revision": 4,
+    "changed_serial": "o2",
+    "body": "synthetic revised manifest"
+  }
+]
